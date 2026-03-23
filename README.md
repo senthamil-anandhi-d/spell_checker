@@ -1,3 +1,13 @@
+---
+title: Floral Spell Checker
+emoji: 🍀
+colorFrom: green
+colorTo: lime
+sdk: streamlit
+app_file: app.py
+pinned: false
+---
+
 # Floral Local Spell Checker
 
 A beautiful desktop application built with Python and Tkinter that locally corrects spelling and grammar for technical content. 
